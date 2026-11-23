@@ -1,0 +1,17 @@
+{
+  "name": "reva-providers",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Independent Vega-compatible provider adapters for Reva",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "npm run typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
