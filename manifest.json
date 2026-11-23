@@ -7,23 +7,5 @@
     "type": "global",
     "disabled": true,
     "hasSettings": false
-  },
-  {
-    "display_name": "JioHotstar",
-    "value": "jiohotstar",
-    "version": "0.1.0",
-    "icon": "",
-    "type": "india",
-    "disabled": true,
-    "hasSettings": false
-  },
-  {
-    "display_name": "CineHD",
-    "value": "cinehd",
-    "version": "0.1.0",
-    "icon": "",
-    "type": "global",
-    "disabled": true,
-    "hasSettings": false
   }
 ]
