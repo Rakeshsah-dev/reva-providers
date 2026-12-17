@@ -1,25 +1,5 @@
-# Reva Providers
+# Kairo
 
-Independent provider project by Rakesh Sah for experimenting with the Vega provider interface. This repository is separate from the Reva Android app.
+Independent Android player and source directory for Rakesh Sah.
 
-## Status
-Early scaffold. Adapters will be implemented only where the source offers lawful, supported metadata and playback access. No DRM circumvention, paywall bypass, credential harvesting, or unauthorized redistribution is implemented.
-
-## Planned adapters
-- NetMirror — research/scaffold; public metadata and explicitly authorized playback only.
-- JioHotstar — official, user-authorized integration only; no DRM bypass.
-- CineHD — research/scaffold; lawful public metadata and authorized playback only.
-
-## Development
-Requirements: Node.js 20+ and npm.
-
-```bash
-npm install
-npm run typecheck
-npm test
-```
-
-The host app supplies networking and any supported authentication/player capabilities through `ProviderContext`. Verify compatibility against the exact Vega/Reva runtime before enabling a provider in a release manifest.
-
-## License
-MIT for original code in this repository. Third-party names and services belong to their respective owners.
+The public catalogue lives in [catalog/kairo.json](catalog/kairo.json) on the `kairo` branch. It contains the 71 standard source profiles, including 29 paused upstream entries. A profile is a configuration, not a guarantee that the site returns playable media. Settings and links published here are public. Never commit credentials, private playback links or signing keys.

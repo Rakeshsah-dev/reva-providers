@@ -1,0 +1,1584 @@
+{
+  "version": 1,
+  "name": "Kairo Sources",
+  "sources": [
+    {
+      "id": "vmovies",
+      "name": "VMovies",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://vegamoviez.cv",
+      "path": "/",
+      "search": "/search.php?q={q}&page=1",
+      "cards": ".blog-items article, .post-list article, #archive-container article, .movies-grid a, article.post",
+      "sections": [
+        {
+          "name": "Netflix",
+          "path": "/web-series/netflix"
+        },
+        {
+          "name": "Amazon Prime",
+          "path": "/web-series/amazon-prime-video"
+        },
+        {
+          "name": "Apple TV+",
+          "path": "/web-series/apple-tv"
+        },
+        {
+          "name": "Action",
+          "path": "/category/movies-by-genres/action"
+        },
+        {
+          "name": "Adventure",
+          "path": "/category/movies-by-genres/adventure"
+        },
+        {
+          "name": "Animation",
+          "path": "/category/movies-by-genres/animation"
+        },
+        {
+          "name": "Biography",
+          "path": "/category/movies-by-genres/biography"
+        },
+        {
+          "name": "Comedy",
+          "path": "/category/movies-by-genres/comedy"
+        },
+        {
+          "name": "Crime",
+          "path": "/category/movies-by-genres/crime"
+        },
+        {
+          "name": "Documentary",
+          "path": "/category/movies-by-genres/documentary"
+        }
+      ]
+    },
+    {
+      "id": "multistream",
+      "name": "MultiStream",
+      "group": "Movies",
+      "engine": "index",
+      "active": true,
+      "origin": "https://v3-cinemeta.strem.io"
+    },
+    {
+      "id": "cncverse",
+      "name": "CNCVerse",
+      "group": "Movies",
+      "engine": "personal",
+      "active": true,
+      "origin": "https://cncverse.dpdns.org",
+      "reason": "Add your configured server manifest."
+    },
+    {
+      "id": "drive",
+      "name": "MoviesDrive",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://new6.moviesdrive.cyou",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".poster-card",
+      "sections": [
+        {
+          "name": "Anime",
+          "path": "/category/anime/"
+        },
+        {
+          "name": "Netflix",
+          "path": "/category/netflix/"
+        },
+        {
+          "name": "4K",
+          "path": "/category/2160p-4k/"
+        },
+        {
+          "name": "Action",
+          "path": "/category/action"
+        },
+        {
+          "name": "Crime",
+          "path": "/category/crime"
+        },
+        {
+          "name": "Comedy",
+          "path": "/category/comedy"
+        },
+        {
+          "name": "Drama",
+          "path": "/category/drama"
+        },
+        {
+          "name": "Horror",
+          "path": "/category/horror"
+        },
+        {
+          "name": "Family",
+          "path": "/category/family"
+        },
+        {
+          "name": "Sci-Fi",
+          "path": "/category/sifi"
+        }
+      ]
+    },
+    {
+      "id": "multi",
+      "name": "MultiMovies",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://m1.multimovies.bar",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": "article.poster-card, article.cinema-slide",
+      "sections": [
+        {
+          "name": "K-drama",
+          "path": "/genre/k-drama"
+        },
+        {
+          "name": "Amazon Prime",
+          "path": "/genre/amazon-prime"
+        },
+        {
+          "name": "Jio Hotstar",
+          "path": "/genre/disney-hotstar"
+        },
+        {
+          "name": "Jio OTT",
+          "path": "/genre/jio-ott"
+        },
+        {
+          "name": "K-drama",
+          "path": "/genre/k-drama"
+        },
+        {
+          "name": "MX Player",
+          "path": "/genre/mx-player"
+        },
+        {
+          "name": "Netflix",
+          "path": "/genre/netflix"
+        },
+        {
+          "name": "Sony Liv",
+          "path": "/genre/sony-liv"
+        },
+        {
+          "name": "Zee 5",
+          "path": "/genre/zee-5"
+        },
+        {
+          "name": "Action",
+          "path": "/genre/action"
+        }
+      ]
+    },
+    {
+      "id": "ultrahub",
+      "name": "4khdHub",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://4khdhub.lol",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".card-grid .movie-card, a.movie-card, .card-grid > div",
+      "sections": [
+        {
+          "name": "Latest TV Shows",
+          "path": "/category/series"
+        },
+        {
+          "name": "Anime",
+          "path": "/category/anime"
+        },
+        {
+          "name": "4K HDR",
+          "path": "/category/-2160p-HDR"
+        }
+      ]
+    },
+    {
+      "id": "cinewood",
+      "name": "Cinewood",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://new3.cinevood.plus",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": "article, .movie-card, .post-card",
+      "sections": [
+        {
+          "name": "Hollywood",
+          "path": "/hollywood/"
+        }
+      ]
+    },
+    {
+      "id": "world4ufree",
+      "name": "World4uFree",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://world4ufree.ng",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".recent-posts article, .recent-posts li, .post-thumb",
+      "sections": [
+        {
+          "name": "Hollywood",
+          "path": "/category/hollywood"
+        },
+        {
+          "name": "Bollywood",
+          "path": "/category/bollywood"
+        },
+        {
+          "name": "Web Series",
+          "path": "/category/web-series"
+        },
+        {
+          "name": "South",
+          "path": "/category/hindi-dubbed-movies/south-indian"
+        },
+        {
+          "name": "Punjabi",
+          "path": "/category/punjabi"
+        },
+        {
+          "name": "Marathi",
+          "path": "/category/bollywood/marathi"
+        },
+        {
+          "name": "Gujarati",
+          "path": "/category/gujarati"
+        },
+        {
+          "name": "Bollywood",
+          "path": "/category/bollywood"
+        },
+        {
+          "name": "Hollywood",
+          "path": "/category/hollywood"
+        }
+      ]
+    },
+    {
+      "id": "katmovies",
+      "name": "KatMoviesHd",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://new.katmoviehd.top",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".recent-posts article, .posts-list article, article",
+      "sections": [
+        {
+          "name": "Netflix",
+          "path": "/category/netflix"
+        },
+        {
+          "name": "Amazon Prime",
+          "path": "/category/amazon-prime"
+        },
+        {
+          "name": "Action",
+          "path": "/category/action"
+        },
+        {
+          "name": "Crime",
+          "path": "/category/crime"
+        },
+        {
+          "name": "Comedy",
+          "path": "/category/comedy"
+        },
+        {
+          "name": "Drama",
+          "path": "/category/drama"
+        },
+        {
+          "name": "Horror",
+          "path": "/category/horror"
+        },
+        {
+          "name": "Family",
+          "path": "/category/family"
+        },
+        {
+          "name": "Sci-Fi",
+          "path": "/category/sifi"
+        },
+        {
+          "name": "Thriller",
+          "path": "/category/triller"
+        }
+      ]
+    },
+    {
+      "id": "moviesmod",
+      "name": "MoviesMod",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://moviesmod.free",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".post-cards article, .post-card",
+      "sections": [
+        {
+          "name": "Netflix",
+          "path": "/ott/netflix"
+        },
+        {
+          "name": "HBO Max",
+          "path": "/ott/hbo-max"
+        },
+        {
+          "name": "Amazon Prime",
+          "path": "/ott/amazon-prime-video"
+        },
+        {
+          "name": "Apple TV+",
+          "path": "/ott/apple-tv"
+        },
+        {
+          "name": "Disney+",
+          "path": "/ott/disney-plus"
+        },
+        {
+          "name": "Hulu",
+          "path": "/ott/hulu"
+        },
+        {
+          "name": "Crunchyroll",
+          "path": "/ott/crunchyroll"
+        },
+        {
+          "name": "Action",
+          "path": "/movies-by-genre/action/"
+        },
+        {
+          "name": "Adventure",
+          "path": "/movies-by-genre/adventure/"
+        },
+        {
+          "name": "Animation",
+          "path": "/movies-by-genre/animated/"
+        }
+      ]
+    },
+    {
+      "id": "uhd",
+      "name": "UHDMovies",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://uhdmovies.forum",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".gridlove-posts .layout-masonry, article",
+      "sections": [
+        {
+          "name": "Web Series",
+          "path": "/web-series"
+        },
+        {
+          "name": "Movies",
+          "path": "/movies"
+        },
+        {
+          "name": "4K HDR",
+          "path": "/4k-hdr"
+        },
+        {
+          "name": "4K HEVC",
+          "path": "/2160p-hevc"
+        },
+        {
+          "name": "HD 10bit",
+          "path": "/1080p-10bit"
+        },
+        {
+          "name": "English Movies",
+          "path": "/movies/english-movies"
+        },
+        {
+          "name": "Dual Audio",
+          "path": "/movies/dual-audio-movies"
+        }
+      ]
+    },
+    {
+      "id": "protonmovies",
+      "name": "ProtonMovies",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://m.protonmovies.space",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".col.mb-4",
+      "sections": [
+        {
+          "name": "Latest",
+          "path": "/movies"
+        },
+        {
+          "name": "Netflix",
+          "path": "/platform/netflix"
+        },
+        {
+          "name": "Disney +",
+          "path": "/platform/disney-hotstar"
+        },
+        {
+          "name": "Amazon Prime",
+          "path": "/platform/amazon-prime-video"
+        }
+      ]
+    },
+    {
+      "id": "cinemaluxe",
+      "name": "CinemaLuxe",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://cinemalux.cyou",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".item.tvshows,.item.movies,.result-item",
+      "sections": [
+        {
+          "name": "Trending",
+          "path": "/genre/latest-trending-releases/"
+        },
+        {
+          "name": "Netflix",
+          "path": "/network/netflix/"
+        },
+        {
+          "name": "Amazon Prime",
+          "path": "/network/prime-video/"
+        },
+        {
+          "name": "Animation",
+          "path": "/genre/anime/"
+        }
+      ]
+    },
+    {
+      "id": "filmyfly",
+      "name": "FilmyFly",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://filmyfiy.co.in",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".A2,.A10,.fl",
+      "sections": [
+        {
+          "name": "Web Series",
+          "path": "/page-cat/42/Web-Series.html"
+        },
+        {
+          "name": "Hollywood",
+          "path": "/page-cat/4/Hollywood-Hindi-Movies.html"
+        }
+      ]
+    },
+    {
+      "id": "moviebox",
+      "name": "MovieBox App",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://officialmoviebox.com",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": "a[href*=detail],a[href*=movie/],a[href*=tv/]"
+    },
+    {
+      "id": "movieboxweb",
+      "name": "MovieBox Web",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://officialmoviebox.com",
+      "path": "/newWeb/movie",
+      "search": "/web/searchResult?keyword={q}",
+      "cards": "a[href*=detail],a[href*=movie/],a[href*=tv/]",
+      "sections": [
+        {
+          "name": "Trending",
+          "path": "/"
+        },
+        {
+          "name": "Movies",
+          "path": "/newWeb/movie"
+        },
+        {
+          "name": "TV Series",
+          "path": "/newWeb/tv-series"
+        }
+      ]
+    },
+    {
+      "id": "gokuhd",
+      "name": "GokuHD",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://gokuhd.my",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": "article",
+      "sections": [
+        {
+          "name": "Action",
+          "path": "/genres/action"
+        },
+        {
+          "name": "Adventure",
+          "path": "/genres/adventure"
+        },
+        {
+          "name": "Comedy",
+          "path": "/genres/comedy"
+        },
+        {
+          "name": "Fantasy",
+          "path": "/genres/fantasy"
+        },
+        {
+          "name": "Romance",
+          "path": "/genres/romance"
+        },
+        {
+          "name": "Sci-Fi",
+          "path": "/genres/sci%e2%80%91fi"
+        }
+      ]
+    },
+    {
+      "id": "dramacool",
+      "name": "DramaCool",
+      "group": "Series",
+      "engine": "web",
+      "active": true,
+      "origin": "https://asianc.id",
+      "path": "/recently-added",
+      "search": "/search?type=drama&keyword={q}",
+      "cards": "ul.list-episode-item li, ul.list-movie li, ul.list-star li",
+      "sections": [
+        {
+          "name": "Recently Added",
+          "path": "/recently-added"
+        },
+        {
+          "name": "Most Popular",
+          "path": "/most-popular-drama"
+        }
+      ]
+    },
+    {
+      "id": "mkvdrama",
+      "name": "MKVDrama",
+      "group": "Series",
+      "engine": "web",
+      "active": false,
+      "origin": "https://mkvdrama.net",
+      "path": "/titles?status=&type=&order=latest",
+      "search": "/titles?search={q}",
+      "cards": "article.bs"
+    },
+    {
+      "id": "eonmovies",
+      "name": "EonMovies",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://new4.eonmovies.click",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".image-container, .movie-card, .card"
+    },
+    {
+      "id": "movies4u",
+      "name": "Movies4U",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://movies4u.fly",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": "article, .movie-card, .post-card",
+      "sections": [
+        {
+          "name": "Web Series",
+          "path": "/category/web-series/"
+        }
+      ]
+    },
+    {
+      "id": "kmmovies",
+      "name": "KmMovies",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://kmmovies.quest",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": "article, .movie-card, .post-card",
+      "sections": [
+        {
+          "name": "Bollywood",
+          "path": "/category/movies/"
+        },
+        {
+          "name": "Dual",
+          "path": "/category/dual-audio/"
+        }
+      ]
+    },
+    {
+      "id": "zeefliz",
+      "name": "Zeefliz",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://zeefliz2.xyz",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": "section.site-main article.post",
+      "sections": [
+        {
+          "name": "Shows",
+          "path": "/category/web-series/"
+        }
+      ]
+    },
+    {
+      "id": "katmoviefix",
+      "name": "KatMovieFix",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://katmoviefix.study",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": "article, .post-card",
+      "sections": [
+        {
+          "name": "Netflix",
+          "path": "/category/netflix/"
+        },
+        {
+          "name": "Anime",
+          "path": "/category/anime/"
+        }
+      ]
+    },
+    {
+      "id": "ringz",
+      "name": "Ringz",
+      "group": "Movies",
+      "engine": "personal",
+      "active": false,
+      "origin": "",
+      "reason": "No public feed was verified. Add your own playlist or JSON feed."
+    },
+    {
+      "id": "netflixmirror",
+      "name": "NetflixMirror",
+      "group": "Series",
+      "engine": "personal",
+      "active": true,
+      "origin": "https://net89.cc",
+      "reason": "No public feed was verified. Add your own playlist or JSON feed."
+    },
+    {
+      "id": "primemirror",
+      "name": "PrimeMirror",
+      "group": "Series",
+      "engine": "personal",
+      "active": true,
+      "origin": "https://net89.cc",
+      "reason": "No public feed was verified. Add your own playlist or JSON feed."
+    },
+    {
+      "id": "disneymirror",
+      "name": "DisneyMirror",
+      "group": "Series",
+      "engine": "personal",
+      "active": true,
+      "origin": "https://net89.cc",
+      "reason": "No public feed was verified. Add your own playlist or JSON feed."
+    },
+    {
+      "id": "hdhub4u",
+      "name": "HdHub4u",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://new18.hdhub4u.cl",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".recent-movies li,.recent-movies article,.recent-movies figure",
+      "sections": [
+        {
+          "name": "Web Series",
+          "path": "/category/web-series"
+        },
+        {
+          "name": "Hollywood ",
+          "path": "/category/hollywood-movies"
+        },
+        {
+          "name": "South Movies",
+          "path": "/category/south-hindi-movies"
+        },
+        {
+          "name": "Action",
+          "path": "/category/action"
+        },
+        {
+          "name": "Crime",
+          "path": "/category/crime"
+        },
+        {
+          "name": "Comedy",
+          "path": "/category/comedy"
+        },
+        {
+          "name": "Drama",
+          "path": "/category/drama"
+        },
+        {
+          "name": "Horror",
+          "path": "/category/horror"
+        },
+        {
+          "name": "Family",
+          "path": "/category/family"
+        },
+        {
+          "name": "Sci-Fi",
+          "path": "/category/sifi"
+        }
+      ]
+    },
+    {
+      "id": "ogomovies",
+      "name": "Ogomovies",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://ogomovies.mobi",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".ml-item",
+      "sections": [
+        {
+          "name": "Movies",
+          "path": "/genre/hollywood/"
+        }
+      ]
+    },
+    {
+      "id": "a111477",
+      "name": "A.111477",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://a.111477.xyz",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".movie-card,.card,.item",
+      "sections": [
+        {
+          "name": "Movies",
+          "path": "/movies/"
+        },
+        {
+          "name": "TV Shows",
+          "path": "/tvs/"
+        },
+        {
+          "name": "K-Drama",
+          "path": "/kdrama/"
+        },
+        {
+          "name": "Asian Drama",
+          "path": "/asiandrama/"
+        }
+      ]
+    },
+    {
+      "id": "vadapav",
+      "name": "VadaPav",
+      "group": "Movies",
+      "engine": "personal",
+      "active": false,
+      "origin": "",
+      "reason": "No public feed was verified. Add your own playlist or JSON feed."
+    },
+    {
+      "id": "moviesapi",
+      "name": "MoviesApi",
+      "group": "Movies",
+      "engine": "personal",
+      "active": false,
+      "origin": "https://vidspark.to",
+      "reason": "The original entry has no catalogue."
+    },
+    {
+      "id": "moviezwap",
+      "name": "MoviezWap",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://www.moviezwap.eat",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": "a[href*=Movie],a[href*=movie]",
+      "sections": [
+        {
+          "name": "Hollywood Telugu Dubbed",
+          "path": "/category/Telugu-Dubbed-Hollywood-Movies-Complete-Set.html"
+        },
+        {
+          "name": "Web Series",
+          "path": "/category/Telugu-Web-Series.html"
+        }
+      ]
+    },
+    {
+      "id": "showbox",
+      "name": "ShowBox",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://www.showbox.media",
+      "path": "/",
+      "search": "/search?keyword={q}",
+      "cards": ".movie-item,.flw-item",
+      "sections": [
+        {
+          "name": "Movies",
+          "path": "/movie"
+        },
+        {
+          "name": "TV Shows",
+          "path": "/tv"
+        }
+      ]
+    },
+    {
+      "id": "ridomovies",
+      "name": "RidoMovies",
+      "group": "Movies",
+      "engine": "index",
+      "active": false,
+      "origin": "https://v3-cinemeta.strem.io"
+    },
+    {
+      "id": "flixhq",
+      "name": "FlixHQ",
+      "group": "Movies",
+      "engine": "personal",
+      "active": false,
+      "origin": "",
+      "reason": "No public feed was verified. Add your own playlist or JSON feed."
+    },
+    {
+      "id": "primewire",
+      "name": "Primewire",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://primewire.pw",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".index_item.index_item_ie"
+    },
+    {
+      "id": "hianime",
+      "name": "HiAnime",
+      "group": "Anime",
+      "engine": "web",
+      "active": false,
+      "origin": "https://hianime.to",
+      "path": "/home",
+      "search": "/search?keyword={q}",
+      "cards": ".flw-item",
+      "sections": [
+        {
+          "name": "Recent",
+          "path": "/anime/zoro/recent-episodes"
+        },
+        {
+          "name": "Top Airing",
+          "path": "/anime/zoro/top-airing"
+        },
+        {
+          "name": "Most Popular",
+          "path": "/anime/zoro/most-popular"
+        },
+        {
+          "name": "Most Favorited",
+          "path": "/anime/zoro/most-favorite"
+        }
+      ]
+    },
+    {
+      "id": "animetsu",
+      "name": "Animetsu",
+      "group": "Anime",
+      "engine": "web",
+      "active": false,
+      "origin": "https://animetsu.net",
+      "path": "/",
+      "search": "/?s={q}"
+    },
+    {
+      "id": "tokyoinsider",
+      "name": "TokyoInsider",
+      "group": "Anime",
+      "engine": "web",
+      "active": false,
+      "origin": "https://tokyoinsider.com",
+      "path": "/anime/",
+      "search": "/?s={q}",
+      "cards": "tr:has(td.c_h2)",
+      "sections": [
+        {
+          "name": "Top Anime",
+          "path": "/anime/search?r=5"
+        },
+        {
+          "name": "Popular Anime",
+          "path": "/anime/"
+        }
+      ]
+    },
+    {
+      "id": "kisskh",
+      "name": "KissKh",
+      "group": "Series",
+      "engine": "drama",
+      "active": true,
+      "origin": "https://kisskh.is",
+      "path": "/api/DramaList/List?type=0&sub=0&country=0&status=0&order=2",
+      "search": "/api/DramaList/Search?q={q}&type=0"
+    },
+    {
+      "id": "dooflix",
+      "name": "Dooflix",
+      "group": "Movies",
+      "engine": "personal",
+      "active": false,
+      "origin": "",
+      "reason": "No public feed was verified. Add your own playlist or JSON feed."
+    },
+    {
+      "id": "rogmovies",
+      "name": "RogMovies",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://rogmovies.boats",
+      "path": "/",
+      "search": "/search.php?q={q}&page=1",
+      "cards": ".blog-items article, .post-list article, #archive-container article, .movies-grid a, article.post",
+      "sections": [
+        {
+          "name": "Netflix",
+          "path": "/web-series/netflix"
+        },
+        {
+          "name": "Amazon Prime",
+          "path": "/web-series/amazon-prime-video"
+        },
+        {
+          "name": "4K Movies",
+          "path": "/movies-by-quality/2160p"
+        },
+        {
+          "name": "Action",
+          "path": "/category/movies-by-genres/action/"
+        },
+        {
+          "name": "Adventure",
+          "path": "/category/movies-by-genres/adventure/"
+        },
+        {
+          "name": "Animation",
+          "path": "/category/movies-by-genres/animation/"
+        },
+        {
+          "name": "Biography",
+          "path": "/category/movies-by-genres/biography/"
+        },
+        {
+          "name": "Comedy",
+          "path": "/category/movies-by-genres/comedy/"
+        },
+        {
+          "name": "Crime",
+          "path": "/category/movies-by-genres/crime/"
+        },
+        {
+          "name": "Documentary",
+          "path": "/category/movies-by-genres/documentary/"
+        }
+      ]
+    },
+    {
+      "id": "topmovies",
+      "name": "TopMovies",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://moviesleech.baby",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".post-cards article, .post-card",
+      "sections": [
+        {
+          "name": "Netflix",
+          "path": "/web-series/tv-shows-by-network/netflix"
+        },
+        {
+          "name": "Hotstar",
+          "path": "/web-series/tv-shows-by-network/hotstar"
+        },
+        {
+          "name": "Amazon Prime",
+          "path": "/web-series/tv-shows-by-network/amazon-prime-video"
+        },
+        {
+          "name": "Apple TV+",
+          "path": "/ott/apple-tv"
+        },
+        {
+          "name": "Disney+",
+          "path": "/ott/disney-plus"
+        },
+        {
+          "name": "Hulu",
+          "path": "/ott/hulu"
+        },
+        {
+          "name": "Crunchyroll",
+          "path": "/ott/crunchyroll"
+        },
+        {
+          "name": "Action",
+          "path": "/movies-by-genre/action/"
+        },
+        {
+          "name": "Adventure",
+          "path": "/movies-by-genre/adventure/"
+        },
+        {
+          "name": "Animation",
+          "path": "/movies-by-genre/animated/"
+        }
+      ]
+    },
+    {
+      "id": "guardahd",
+      "name": "GuardaHD",
+      "group": "Movies",
+      "engine": "index",
+      "active": false,
+      "origin": "https://v3-cinemeta.strem.io"
+    },
+    {
+      "id": "skymoviehd",
+      "name": "SkyMovieHD",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://new6.skymovieshd.clinic",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": "article.latestpost",
+      "sections": [
+        {
+          "name": "JIo-Studios",
+          "path": "/category/jio-studios/"
+        }
+      ]
+    },
+    {
+      "id": "joya9tv",
+      "name": "Joya9tv",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://joya9tv1.com",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": "article.item.movies, .result-item article",
+      "sections": [
+        {
+          "name": "Hollywood-Movies",
+          "path": "/genre/hollywood-movies/"
+        },
+        {
+          "name": "Bangali-Movies",
+          "path": "/genre/bengali-movies/"
+        }
+      ]
+    },
+    {
+      "id": "animestream",
+      "name": "AnimeStream",
+      "group": "Anime",
+      "engine": "json",
+      "active": false,
+      "origin": "https://anime.uniquestream.net",
+      "path": "/api/v1/videos/new?page=1&limit=30&type=all",
+      "search": "/api/v1/search?q={q}"
+    },
+    {
+      "id": "torrentio",
+      "name": "Torrentio",
+      "group": "Movies",
+      "engine": "personal",
+      "active": true,
+      "origin": "https://torrentio.strem.fun",
+      "reason": "Torrent links do not work in the direct player."
+    },
+    {
+      "id": "cinefreak",
+      "name": "CineFreak",
+      "group": "Movies",
+      "engine": "web",
+      "active": false,
+      "origin": "https://cinefreak.net",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".movie-card",
+      "sections": [
+        {
+          "name": "WEB-Series",
+          "path": "/web-series"
+        },
+        {
+          "name": "Dual Audio",
+          "path": "/dual-audio"
+        },
+        {
+          "name": "Hindi Movies",
+          "path": "/hindi-movies"
+        },
+        {
+          "name": "English Movies",
+          "path": "/english-movies"
+        },
+        {
+          "name": "Spanish",
+          "path": "/spanish"
+        },
+        {
+          "name": "Action & Adventure",
+          "path": "/genre/action-adventure"
+        },
+        {
+          "name": "Comedy",
+          "path": "/genre/comedy"
+        },
+        {
+          "name": "Drama",
+          "path": "/genre/drama"
+        },
+        {
+          "name": "Romance",
+          "path": "/genre/romance"
+        },
+        {
+          "name": "Crime",
+          "path": "/genre/crime"
+        }
+      ]
+    },
+    {
+      "id": "anikoto",
+      "name": "Anikoto",
+      "group": "Anime",
+      "engine": "web",
+      "active": true,
+      "origin": "https://anikototv.bz",
+      "path": "/most-viewed",
+      "search": "/filter?keyword={q}",
+      "cards": ".ani.items .item, .items .item, div.item",
+      "sections": [
+        {
+          "name": "Popular",
+          "path": "/most-viewed"
+        },
+        {
+          "name": "Recently Updated",
+          "path": "/latest-updated"
+        },
+        {
+          "name": "New Releases",
+          "path": "/new-release"
+        },
+        {
+          "name": "Top Rated",
+          "path": "/filter?sort=score"
+        },
+        {
+          "name": "Anime Movies",
+          "path": "/type/movie"
+        },
+        {
+          "name": "Ongoing Anime",
+          "path": "/status/currently-airing"
+        },
+        {
+          "name": "Completed Anime",
+          "path": "/status/finished-airing"
+        },
+        {
+          "name": "Action",
+          "path": "/genre/action"
+        },
+        {
+          "name": "Adventure",
+          "path": "/genre/adventure"
+        },
+        {
+          "name": "Comedy",
+          "path": "/genre/comedy"
+        }
+      ]
+    },
+    {
+      "id": "kickassanime",
+      "name": "KickAssAnime",
+      "group": "Anime",
+      "engine": "json",
+      "active": true,
+      "origin": "https://kaa.lt",
+      "path": "/api/show/trending",
+      "search": "/api/show/search?q={q}"
+    },
+    {
+      "id": "animesub",
+      "name": "AnimeSub+",
+      "group": "Anime",
+      "engine": "web",
+      "active": true,
+      "origin": "https://myanimelist.net",
+      "path": "/topanime.php",
+      "search": "/anime.php?q={q}",
+      "cards": "tr.ranking-list, .seasonal-anime"
+    },
+    {
+      "id": "everything",
+      "name": "Everything",
+      "group": "Movies",
+      "engine": "index",
+      "active": false,
+      "origin": "https://v3-cinemeta.strem.io"
+    },
+    {
+      "id": "castle",
+      "name": "Castle TV",
+      "group": "Movies",
+      "engine": "personal",
+      "active": true,
+      "origin": "https://api.hlowb.com",
+      "reason": "A supported account API is required."
+    },
+    {
+      "id": "animesalt",
+      "name": "AnimeSalt",
+      "group": "Anime",
+      "engine": "web",
+      "active": true,
+      "origin": "https://animesalt.in",
+      "path": "/browse/trending",
+      "search": "/search?q={q}",
+      "cards": "article, .movie-card, .post, .item",
+      "sections": [
+        {
+          "name": "Trending",
+          "path": "/browse/trending"
+        },
+        {
+          "name": "Series",
+          "path": "/browse/tv"
+        },
+        {
+          "name": "Movies",
+          "path": "/browse/movies"
+        }
+      ]
+    },
+    {
+      "id": "animeworld",
+      "name": "AnimeWorld",
+      "group": "Anime",
+      "engine": "web",
+      "active": true,
+      "origin": "https://watchanimeworld.one",
+      "path": "/series/",
+      "search": "/?s={q}",
+      "cards": "article, .post, .item, .movie-card, .post-item",
+      "sections": [
+        {
+          "name": "Series",
+          "path": "/series/"
+        }
+      ]
+    },
+    {
+      "id": "movielinkbd",
+      "name": "MovieLinkBD",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://movielinkbd.tv",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": ".movie-card, .ml-card",
+      "sections": [
+        {
+          "name": "Movies",
+          "path": "/type/movies"
+        },
+        {
+          "name": "Series",
+          "path": "/type/series"
+        },
+        {
+          "name": "Indonesian",
+          "path": "/language/indonesian"
+        },
+        {
+          "name": "Bangla",
+          "path": "/language/bangla"
+        }
+      ]
+    },
+    {
+      "id": "mxplayer",
+      "name": "MX Player",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://www.mxplayer.in",
+      "path": "/movie-videos",
+      "search": "/?s={q}",
+      "cards": "a[href*=/movie/],a[href*=/show/]"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "group": "Movies",
+      "engine": "youtube",
+      "active": true,
+      "origin": "https://www.youtube.com"
+    },
+    {
+      "id": "kartoons",
+      "name": "Kartoons",
+      "group": "Anime",
+      "engine": "web",
+      "active": true,
+      "origin": "https://kartoons.to",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": "article,.card,.movie-card",
+      "sections": [
+        {
+          "name": "Latest Shows",
+          "path": "/catalog/show"
+        },
+        {
+          "name": "Latest Movies",
+          "path": "/catalog/movie"
+        },
+        {
+          "name": "Popular Shows",
+          "path": "/catalog/show?catalog=popular"
+        },
+        {
+          "name": "Popular Movies",
+          "path": "/catalog/movie?catalog=popular"
+        }
+      ]
+    },
+    {
+      "id": "oneflex",
+      "name": "1Flex",
+      "group": "Movies",
+      "engine": "index",
+      "active": true,
+      "origin": "https://v3-cinemeta.strem.io"
+    },
+    {
+      "id": "internetarchive",
+      "name": "Internet Archive",
+      "group": "Movies",
+      "engine": "archive",
+      "active": true,
+      "origin": "https://archive.org"
+    },
+    {
+      "id": "rareanimes",
+      "name": "Rareanimes",
+      "group": "Anime",
+      "engine": "web",
+      "active": true,
+      "origin": "https://www.rareanimes.foo",
+      "path": "/home/",
+      "search": "/?s={q}",
+      "cards": "article, .herald-post",
+      "sections": [
+        {
+          "name": "Trending",
+          "path": "/home/"
+        }
+      ]
+    },
+    {
+      "id": "durbinlive",
+      "name": "DurbinLive",
+      "group": "Live TV",
+      "engine": "web",
+      "active": false,
+      "origin": "https://durbinlive.live",
+      "path": "/livetv",
+      "search": "/?s={q}",
+      "cards": ".card, .channel, .item",
+      "sections": [
+        {
+          "name": "Sports Events",
+          "path": "/sports"
+        },
+        {
+          "name": "Live TV",
+          "path": "/livetv"
+        },
+        {
+          "name": "Football Events",
+          "path": "/sports?cat_id=12"
+        },
+        {
+          "name": "Cricket TV",
+          "path": "/livetv?cat_id=6"
+        },
+        {
+          "name": "Football TV",
+          "path": "/livetv?cat_id=7"
+        }
+      ]
+    },
+    {
+      "id": "livetgtv",
+      "name": "LiveTG TV",
+      "group": "Live TV",
+      "engine": "personal",
+      "active": false,
+      "origin": "https://livetgtv.lovable.app",
+      "reason": "Add a public playlist that you manage."
+    },
+    {
+      "id": "anidream",
+      "name": "AniDream",
+      "group": "Anime",
+      "engine": "web",
+      "active": true,
+      "origin": "https://anidream.to",
+      "path": "/home",
+      "search": "/?s={q}"
+    },
+    {
+      "id": "extraflix",
+      "name": "ExtraFlix",
+      "group": "Movies",
+      "engine": "web",
+      "active": true,
+      "origin": "https://e15.extraflix.mobi",
+      "path": "/",
+      "search": "/?s={q}",
+      "cards": "article.entry-card, article.post",
+      "sections": [
+        {
+          "name": "Movies",
+          "path": "/category/movies"
+        },
+        {
+          "name": "Web Series",
+          "path": "/category/web-series"
+        },
+        {
+          "name": "Hindi Movies",
+          "path": "/category/movies/hindi-movies"
+        },
+        {
+          "name": "Hollywood Movies",
+          "path": "/category/movies/hollywood-movies"
+        },
+        {
+          "name": "South Indian Movies",
+          "path": "/category/movies/south-indian-movies"
+        },
+        {
+          "name": "Hindi Web Series",
+          "path": "/category/web-series/hindi-web-series"
+        },
+        {
+          "name": "South Indian Web Series",
+          "path": "/category/web-series/south-indian-web-series"
+        },
+        {
+          "name": "Amazon Prime Video",
+          "path": "/category/ott/amazon-prime-video"
+        },
+        {
+          "name": "Netflix",
+          "path": "/category/ott/netflix"
+        },
+        {
+          "name": "Action",
+          "path": "/category/genre/action-movies"
+        }
+      ]
+    },
+    {
+      "id": "kartoons2",
+      "name": "Kartoons2",
+      "group": "Anime",
+      "engine": "addon",
+      "active": true,
+      "origin": "https://cd2735efc006-orangestream.baby-beamup.club",
+      "path": "/catalog/series/toonix_trending.json",
+      "search": "/catalog/series/toonix_trending/search={q}.json"
+    },
+    {
+      "id": "livetv",
+      "name": "Live TV",
+      "group": "Live TV",
+      "engine": "playlist",
+      "active": true,
+      "origin": "https://iptv-org.github.io/iptv/countries/in.m3u"
+    }
+  ],
+  "featured": []
+}
