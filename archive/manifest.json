@@ -1,0 +1,12 @@
+[
+  {
+    "value": "revaArchiveHosted",
+    "version": "0.1.0",
+    "display_name": "Reva Internet Archive",
+    "type": "global",
+    "disabled": false,
+    "icon": "",
+    "path": "modules/revaArchiveHosted",
+    "hasSettings": false
+  }
+]
