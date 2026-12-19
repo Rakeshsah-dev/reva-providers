@@ -1,11 +1,11 @@
 [
   {
-    "display_name": "NetMirror",
-    "value": "netmirror",
+    "value": "revaPlaylist",
     "version": "0.1.0",
-    "icon": "",
+    "display_name": "Reva Playlist",
     "type": "global",
-    "disabled": true,
-    "hasSettings": false
+    "disabled": false,
+    "icon": "",
+    "hasSettings": true
   }
 ]
